@@ -1,0 +1,31 @@
+h2 {
+  font-family: "Rye", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+body{
+    background-color: #64dae293;
+    background:linear-gradient(to right,#ff7e5f, #48b3ddaf)
+}
+#addBtn:hover{
+    background-color: #eb6111f1;
+    color: white;
+    transform: scale(1.1);
+    transition:0.3;
+}
+@keyframes yanipSönme {
+    0% { box-shadow: 0 0 5px red}
+    50% { box-shadow: 0 0 20px red, 0 0 30px darkred;}
+    100% { box-shadow: 0 0 5px red}
+}
+.btn-danger{
+    animation: yanipSönme 1.5s infinite;
+}
+.yapildi{
+    text-decoration: line-through;
+    color: gray;
+    background-color: #0ab37abd !important;
+    transition: 0.3s;
+    
+}
