@@ -5,8 +5,8 @@ A to-do list web app built with **HTML**, **CSS** and **JavaScript**.
 ## Features
 
 - Add new tasks to your list
-- Mark tasks as done with the ✔ button
-- Remove tasks with the ✖ button
+- Mark tasks as done with the check button
+- Remove tasks with the X button
 - Warning message if you try to add an empty task
 
 ## Project structure
@@ -25,4 +25,4 @@ Writing the logic was confusing at times, but building something interactive mad
 
 ## Tech stack
 
-HTML · CSS · JavaScript · Bootstrap · Font Awesome
+HTML, CSS, JavaScript, Bootstrap, Font Awesome
